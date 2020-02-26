@@ -1,17 +1,21 @@
 # 0.1.3
 Changes to createToAddress function to fix issues with paths that have spaces
+
 Synchronizer:
+
 change from computed variables to functions to allow throwing errors to clients
+
 https://github.com/zcash/ZcashLightClientKit/pull/84
+
 
 # 0.2.0 
 _Warning: This changes might break interfaces on your project_
 
-upgraded to note-spending-v7
-fixed memory leak and blockrange error
-fixed memory cycles and leaks
-Fixed capture blocks retaining references
-fixed bug where compact block processor wouldn't reschedule
-add address validation functionality to Initializer
-Fixes to initializer, added v7 methods, documented API. Fixed compact block processor not initializing correctly upon new wallets.
-use "zip32 compliant" seed on demo app
+* upgraded to note-spending-v7
+* fixed memory leak and blockrange error
+* fixed memory cycles and leaks
+* Fixed capture blocks retaining references
+* fixed bug where compact block processor wouldn't reschedule
+* add address validation functionality to Initializer
+* Fixes to initializer, added v7 methods, documented API. Fixed compact block processor not initializing correctly upon new wallets.
+* use "zip32 compliant" seed on demo app
