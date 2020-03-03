@@ -1,11 +1,8 @@
-# 0.1.3
-Changes to createToAddress function to fix issues with paths that have spaces
+# 0.2.1
+**IMPORTANT: this version contains a critical fix, upgrade to it as soon as possible**
 
-Synchronizer:
-
-change from computed variables to functions to allow throwing errors to clients
-
-https://github.com/zcash/ZcashLightClientKit/pull/84
+* [CRITICAL] Fixed a hardcoded COIN_TYPE on lib.rs
+* added mainnet checkpoints 
 
 
 # 0.2.0 
@@ -20,8 +17,13 @@ _Warning: This changes might break interfaces on your project_
 * Fixes to initializer, added v7 methods, documented API. Fixed compact block processor not initializing correctly upon new wallets.
 * use "zip32 compliant" seed on demo app
 
-# 0.2.1
-**IMPORTANT: this version contains a critical fix, upgrade to it as soon as possible**
+# 0.1.3
+Changes to createToAddress function to fix issues with paths that have spaces
 
-* [CRITICAL] Fixed a hardcoded COIN_TYPE on lib.rs
-* added mainnet checkpoints 
+Synchronizer:
+
+change from computed variables to functions to allow throwing errors to clients
+
+https://github.com/zcash/ZcashLightClientKit/pull/84
+
+
