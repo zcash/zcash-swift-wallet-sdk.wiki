@@ -19,3 +19,9 @@ _Warning: This changes might break interfaces on your project_
 * add address validation functionality to Initializer
 * Fixes to initializer, added v7 methods, documented API. Fixed compact block processor not initializing correctly upon new wallets.
 * use "zip32 compliant" seed on demo app
+
+# 0.2.1
+**IMPORTANT: this version contains a critical fix, upgrade to it as soon as possible**
+
+* [CRITICAL] Fixed a hardcoded COIN_TYPE on lib.rs
+* added mainnet checkpoints 
