@@ -1,3 +1,16 @@
+# 0.3.0
+
+* testing: fix test crash
+* fix: updated sample code where interface changed
+* ENHANCEMENT: Retry support + error management
+* FIX: processor crashes when lightwalletd has not caught up with latest height
+* Better error handing when scanning fails
+* [IMPORTANT] update librustzcash to commit 52d8b436300724bc4b83aa4a0c659ab34c3dbce7
+* improved docs Move read.me up a directory
+* NEW: Integrate logging capabilities
+* FIX: account initialization error
+* ENHANCEMENT: Mainnet checkpoints (#88)
+
 # 0.2.1
 **IMPORTANT: this version contains a critical fix, upgrade to it as soon as possible**
 
