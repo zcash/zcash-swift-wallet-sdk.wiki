@@ -1,3 +1,5 @@
+# 0.3.1
+* Reverted  -> update librustzcash to commit 52d8b436300724bc4b83aa4a0c659ab34c3dbce7
 # 0.3.0
 
 * testing: fix test crash
