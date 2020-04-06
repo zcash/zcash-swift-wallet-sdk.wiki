@@ -1,3 +1,11 @@
+# 0.3.2
+
+*  reorg testing (#104)
+*  Docs - Fix typos and cleanup (#103)
+*  ZcashRustBackend.decryptAndStoreTransaction() 
+*  Enhance logging on compact block processor
+*  parameterize helper method with constant
+
 # 0.3.1
 * Reverted  -> update librustzcash to commit 52d8b436300724bc4b83aa4a0c659ab34c3dbce7
 # 0.3.0
