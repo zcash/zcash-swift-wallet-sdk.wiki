@@ -1,3 +1,6 @@
+# 0.4.0
+* Updated GRPC dependency to Swift GRPC NIO. this change does not break any public interfaces
+
 # 0.3.2
 
 *  reorg testing (#104)
