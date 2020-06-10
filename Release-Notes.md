@@ -1,3 +1,19 @@
+# 0.5.0
+* Enable heartwood. (#138)
+* Update LICENSE
+* Switch to MnemonicSwift (#142)
+* Issue 136 Null bytes in strings effectively truncate the string from … (#140)
+* Fixes issue 136 - expiry height -1 on pending transactions (#139)
+* Advanced Re Org tests + Balance tests (#137)
+* CI doc mods (#116)
+* Update issue templates
+* Replace the threat model with the one on readthedocs (#131)
+* Add bug report and feature request issue templates
+* remove commit lock from podfile
+* Canonical empty memo test (#112)
+* Memo tests (#111)
+* Decrypt transactions. Full wallet restore (#110)
+
 # 0.4.0
 * Updated GRPC dependency to Swift GRPC NIO. this change does not break any public interfaces
 
