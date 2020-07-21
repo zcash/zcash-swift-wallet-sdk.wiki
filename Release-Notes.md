@@ -1,3 +1,5 @@
+# 0.5.1
+* remove MnemonicKit dependency from tests
 # 0.5.0
 * Enable heartwood. (#138)
 * Update LICENSE
