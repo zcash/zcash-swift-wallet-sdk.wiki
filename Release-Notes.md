@@ -1,3 +1,9 @@
+# 0.5.2
+* update Librustzcash to point to master repo!
+* enhance pending transaction handling (#160)
+* Added memo demo! 
+* automation!
+
 # 0.5.1
 * remove MnemonicKit dependency from tests
 # 0.5.0
