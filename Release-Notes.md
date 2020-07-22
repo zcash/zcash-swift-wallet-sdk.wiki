@@ -1,3 +1,6 @@
+# 0.5.3
+* Fixes #158 #132 #134 #135 #133
+
 # 0.5.2
 * update Librustzcash to point to master repo!
 * enhance pending transaction handling (#160)
