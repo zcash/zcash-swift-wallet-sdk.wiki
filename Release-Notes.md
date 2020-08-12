@@ -1,3 +1,8 @@
+# 0.6.1
+* Updated librustzcash to support Canopy on testnet
+
+# 0.6.0
+* Error handling improvements (breaks API)
 # 0.5.3
 * Fixes #158 #132 #134 #135 #133
 
