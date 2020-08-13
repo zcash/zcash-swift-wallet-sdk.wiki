@@ -1,3 +1,5 @@
+# 0.6.2
+* added new checkpoints for testnet and mainnet
 # 0.6.1
 * Updated librustzcash to support Canopy on testnet
 
