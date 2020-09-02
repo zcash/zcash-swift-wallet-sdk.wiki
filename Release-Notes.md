@@ -1,3 +1,6 @@
+# 0.6.3
+* readme warning on issues with rustc 1.46.0
+* improvement on build system to help switch network environment faster
 # 0.6.2
 * added new checkpoints for testnet and mainnet
 # 0.6.1
