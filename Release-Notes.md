@@ -1,4 +1,5 @@
 # 0.6.3
+* updated to gRPC-Swift 1.0.0-alpha19
 * readme warning on issues with rustc 1.46.0
 * improvement on build system to help switch network environment faster
 # 0.6.2
