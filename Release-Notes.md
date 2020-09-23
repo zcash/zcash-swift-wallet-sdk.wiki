@@ -1,3 +1,7 @@
+# 0.6.4
+* FIX: transaction details listing duplicate transactions on certain transactions with several outputs and inputs
+* added checkpoints
+
 # 0.6.3
 * updated to gRPC-Swift 1.0.0-alpha19
 * readme warning on issues with rustc 1.46.0
