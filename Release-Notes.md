@@ -1,3 +1,12 @@
+# 0.7.0
+Improvements: 
+* #22 Sapling parameter downloader
+* #201 Throw exception when seed can't be provided
+* #204 Add DerivationTool to Initializer
+* #205 Add IVK initialization capabilities to Initializer
+* #206 [community request @esengulov] add extension function to identify inbound v. outbound txs on a client side
+* #207 [community request @esengulov] Add extension function for timestamps on transactions  
+
 # 0.6.4
 * FIX: transaction details listing duplicate transactions on certain transactions with several outputs and inputs
 * added checkpoints
