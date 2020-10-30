@@ -1,3 +1,10 @@
+# 0.7.1
+* Issue 208 - Improve API method to request transaction history
+* Added Found transaction notification to SDK Synchronizer
+* Add darksidewalletd tests for foundTransactions notifications
+* [CRITICAL] Fix sqlite crate canopy issue. Add a new checkpoint to aid testing
+* FIX - UNIQUE constraint violation when an operation failed
+
 # 0.7.0
 Improvements: 
 * #22 Sapling parameter downloader
