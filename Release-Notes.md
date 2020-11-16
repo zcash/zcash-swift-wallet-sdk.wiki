@@ -1,3 +1,6 @@
+# 0.7.2
+* Checkpoint for Mainnet 
+
 # 0.7.1
 * Issue 208 - Improve API method to request transaction history
 * Added Found transaction notification to SDK Synchronizer
