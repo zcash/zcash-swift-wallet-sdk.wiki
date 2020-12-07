@@ -1,3 +1,10 @@
+# 0.8.0
+* [IMPORTANT] Issue #237 Untie SDKSynchronizer from UIApplication Events
+* Fix #236 fix CI problem
+* Issue #176 operation gets cancelled when backgrounding
+* Issue #136 on https://github.com/zcash/zcash-ios-wallet
+* Issue #123 on https://github.com/zcash/zcash-ios-wallet
+* PR from @ant013: Forcibly change the state to stopped when the handle cancels any task in OperationQueue
 # 0.7.2
 * Checkpoint for Mainnet 
 
