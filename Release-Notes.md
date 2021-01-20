@@ -1,3 +1,9 @@
+# 0.9.1
+* Fix: issue #240 reorg not catched because of ARC dealloc
+
+# 0.9.0
+* implement ZIP-313 reducing fees to 1000 zatoshi
+
 # 0.8.0
 * [IMPORTANT] Issue #237 Untie SDKSynchronizer from UIApplication Events
 * Fix #236 fix CI problem
